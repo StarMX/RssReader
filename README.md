@@ -12,5 +12,3 @@ make dev
 make build
 ./publish/RssReader.Api
 ```
-
-详细规范见 `.trae/specs/rss-subscription-system/`。
