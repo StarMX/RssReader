@@ -1,0 +1,11 @@
+bin/
+obj/
+*.user
+node_modules/
+dist/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/INITIAL_PASSWORD.txt
+.vs/
+.vscode/

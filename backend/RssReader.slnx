@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RssReader.Api/RssReader.Api.csproj" />
+  <Project Path="RssReader.Core/RssReader.Core.csproj" />
+  <Project Path="RssReader.Infrastructure/RssReader.Infrastructure.csproj" />
+</Solution>
